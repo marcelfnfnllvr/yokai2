@@ -17,6 +17,10 @@ Wenn der Erfolgsgrad erreicht wird, gilt die Probe als bestanden. Wird nur die H
 
 Bei einer Gefahrenprobe wird eine bestimmte Anzahl von W6 gegen den Korruptionswert des Charakters geworfen. Ist einer der Würfel im Ergebnis höher, steigt der Korruptionswert um eine Stufe. Falls mehrere der W6 höher sind steigt die Stufe entsprechend mehrfach. Die Spielleitung legt fest, wie viele W6 der Spieler werfen muss. In ungefährlichen Situationen ist keine Gefahrenprobe nötig. Sollte die Situation jedoch eine Gefahr darstellen, können es ein, zwei oder sogar drei Würfel sein. Sobald der Spieler eine seiner Fähigkeiten nutzt, muss die Gefahrenprobe immer mit einem Würfel extra bestanden werden. Anstatt das der Korroptionswert steigt kann immer auch ein Attribut oder ein Gegenstand temporär gestrichen werden.
 
+### Hilfe anbieten
+
+In Yokai2 gibt es zwei Möglichkeiten, jemandem zu helfen: den passiven und den aktiven Weg. Beim passiven Weg hat ein Spielercharakter einen anderen Spielercharakter als Beziehung auf seiner Beziehungskarte. Sind beide Charaktere an einer Szene beteiligt, darf der Charakter, der die Probe ablegt, den Würfel des anderen Charakters in den Würfelpool aufnehmen, sofern es in der Situation sinnvoll ist, Hilfe anzubieten. Beim aktiven Weg beteiligen sich zwei oder mehr Charaktere an einer Situation und bilden jeweils ihren eigenen Würfelpool. Die gewürfelten Erfolge werden addiert und gemeinsam gegen den Erfolgsgrad der Situation gerechnet. Sollte die Situation eine Gefahrenprobe erfordern, muss diese von jedem teilnehmenden Charakter einzeln abgelegt werden. Überzählige Würfel, die zum Senken verwendet werden, zählen immer nur individuell und nicht für die gesamte Gruppe.
+
 ### Überzählige Erfolge
 
 Überzählige Erfolge können für verschiedene Zwecke eingesetzt werden. Sie gelten nur dann als überzählig, wenn sie nicht für eine besonders bestandene Probe verwendet werden oder wenn nicht genügend überzählige Erfolge vorhanden sind, um eine besonders bestandene Probe zu erreichen.
@@ -30,7 +34,13 @@ Spielende können sich einen zusätzlichen W6 oder W12 zulegen, entweder vor ode
 
 ### Sich ausruhen und seine Geschichte schreiben
 
-Während einer Spielsession darf ein Charakter sich einmal ausruhen und alle seine Zustände heilen. Dies kann er bei einem Onigiri auf einer Bank, bei warmen Ramen im Restaurant oder auch alleine in seinem Hotelzimmer tun. Nach dem Ausruhen muss er eine neue Geschichte beginnen oder eine bestehende weitererzählen. Als Belohnung erhält er einen Bonuswürfel, dessen Wert dem angegebenen Geschichtenwürfel entspricht. Insgesamt stehen ihm vier Geschichten zur Verfügung, eine für jede Attributskarte, die er besitzt. Mit dem Abschluss der letzten Geschichte auf der letzten Karte endet gleichzeitig auch der Weg des Charakters. Jedes Mal, wenn eine Geschichte fortgeführt wird, muss ein Attribut auf der Attributskarte, die er erzählt, gesteigert oder ein neues Attribut erstellt werden. Ein Attribut startet immer mit einem 1W6 und kann dann zu einem 2W6 gesteigert werden.
+Während einer Spielsession darf ein Charakter sich einmal ausruhen und alle seine Zustände heilen. Dies kann er bei einem Onigiri auf einer Bank, bei warmen Ramen im Restaurant oder auch alleine in seinem Hotelzimmer tun. Nach dem Ausruhen muss er eine neue Geschichte beginnen oder eine bestehende weitererzählen. Als Belohnung erhält er einen Bonuswürfel, dessen Wert dem angegebenen Geschichtenwürfel entspricht. Insgesamt stehen ihm vier Geschichten zur Verfügung, eine für jede Attributskarte, die er besitzt. Mit dem Abschluss der letzten Geschichte auf der letzten Karte endet gleichzeitig auch der Weg des Charakters. Jedes Mal, wenn eine Geschichte fortgeführt wird, muss ein Attribut auf der Attributskarte, die er erzählt, gesteigert, eine Fähigkeit erhöht werden oder ein neues Attribut erstellt werden. Ein Attribut startet immer mit einem 1W6 und kann dann zu einem 2W6 gesteigert werden.
+
+### Fähigkeiten lernen und steigern
+
+Fähigkeiten lassen sich bei Personen erlernen, die eins mit den Yokai geworden sind. Die Gruppe kann Hinweise auf solche Personen sammeln und sie bestimmen. Sobald sie eine Person bestimmt haben, können sie diese aufsuchen und Fähigkeiten tauschen oder neu hinzufügen. Sie können Fähigkeiten von allen Yokai lernen, die sie als Gruppe schon einmal erfolgreich gebannt haben.
+
+Fähigkeiten können von einem W12 auf 2W12 gesteigert werden, indem zwei Geschichten schreiben Aktionen auf eine Fähigkeit angewandt werden. Bei der zweiten Anwendung steigert sich der Würfel.
 
 ### Auf Messers Schneide
 
@@ -48,6 +58,10 @@ Zu Beginn der Kampagne erhält jeder Charakter einen eigenen Ort. Darüber hinau
 
 Zu Beginn der Kampagne darf jeder Charakter sich einen wichtigen Gegenstand in seinem Zuhause platzieren. Danach darf jeder weitere Charakter ihm auch noch einen Gegenstand geben. Diese Gegenstände dürfen einmalig genutzt werden, um einen W12-Würfel zu bekommen. Es ist möglich, auf den Abenteuern weitere Gegenstände zu sammeln und dem eigenen Zuhause hinzuzufügen.
 
+### Abenteuerfragen beantworten
+
+Sobald die Gruppe genug Hinweise gesammelt hat und sich in der Lage fühlt, eine Abenteuerfrage innerhalb eines Abenteuers zu beantworten, darf sie dies zu jedem Zeitpunkt tun. Die von der Gruppe formulierte Antwort wird von allen Beteiligten als gegeben hingenommen, ist jetzt Teil der Welt und der Geschichte. Allerdings wird über einen Wurf festgestellt, ob es noch Komplikationen mit der Antwort gibt. Wenn eine Abenteuerfrage mit einer Schwierigkeit von 1 mit drei Hinweisen beantwortet wird, hat die Gruppe drei weiße Würfel, um einen 5 oder eine 6 im Ergebnis zu würfeln. Der Wurf kann nicht wiederholt werden. Sollte keine 5 oder 6 erzielt werden, gibt es mit der Beantwortung eine Komplikation, die der Spielleiter frei bestimmen darf. Bei manchen Abenteuerfragen sind eventuelle Komplikationen mit angegeben.
+
 ### Einen Charakter erstellen
 
 Zu Beginn darf der Spieler seinem Charakter vier W1-Attribute, zwei W2-Attribute und ein W12-Attribute geben. Diese darf er auf seine vier Attributskarten verteilen.
@@ -64,7 +78,7 @@ Yokai müssen immer erst im Kampf besiegt werden, das muss nicht zwingend physis
 
 ### Die Demension wechseln
 
-Um auf die Geisterebene zu kommen muss der entsprechende Charakter einfach nur eine Gefahrenprobe ablegen. Der wurf ist immer erfolgreich es wird lediglich geprüft ob er einene Zustand davonträgt.
+Um auf die Geisterebene zu kommen muss der entsprechende Charakter einfach nur eine Gefahrenprobe ablegen. Der Wurf ist immer erfolgreich es wird lediglich geprüft ob er einene Zustand davonträgt.
 
 ### Abenteuer
 
