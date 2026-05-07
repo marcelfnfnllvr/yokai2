@@ -58,6 +58,10 @@ Zu Beginn der Kampagne erhält jeder Charakter einen eigenen Ort. Darüber hinau
 
 Zu Beginn der Kampagne darf jeder Charakter sich einen wichtigen Gegenstand in seinem Zuhause platzieren. Danach darf jeder weitere Charakter ihm auch noch einen Gegenstand geben. Diese Gegenstände dürfen einmalig genutzt werden, um einen W12-Würfel zu bekommen. Es ist möglich, auf den Abenteuern weitere Gegenstände zu sammeln und dem eigenen Zuhause hinzuzufügen.
 
+### Verbrauchsgegenstände
+
+Nach dem Erstellen der Charaktere kann das Inventar durch im Abenteuer gefundene Gegenstände erweitert werden. Diese können einen W6- bis einen W12-Würfel enthalten. Diese können einmalig oder mehrfach genutzt werden, jedoch niemals unendlich oft. Gegenstände verbrauchen sich immer. 
+
 ### Abenteuerfragen beantworten
 
 Sobald die Gruppe genug Hinweise gesammelt hat und sich in der Lage fühlt, eine Abenteuerfrage innerhalb eines Abenteuers zu beantworten, darf sie dies zu jedem Zeitpunkt tun. Die von der Gruppe formulierte Antwort wird von allen Beteiligten als gegeben hingenommen, ist jetzt Teil der Welt und der Geschichte. Allerdings wird über einen Wurf festgestellt, ob es noch Komplikationen mit der Antwort gibt. Wenn eine Abenteuerfrage mit einer Schwierigkeit von 1 mit drei Hinweisen beantwortet wird, hat die Gruppe drei weiße Würfel, um einen 5 oder eine 6 im Ergebnis zu würfeln. Der Wurf kann nicht wiederholt werden. Sollte keine 5 oder 6 erzielt werden, gibt es mit der Beantwortung eine Komplikation, die der Spielleiter frei bestimmen darf. Bei manchen Abenteuerfragen sind eventuelle Komplikationen mit angegeben.
@@ -76,9 +80,13 @@ Idee: Monster haben einen neuen Wert: Wut. Dieser bestimmt ob sich der Kampf ver
 
 Yokai müssen immer erst im Kampf besiegt werden, das muss nicht zwingend physisches Kämpfen bedeuten und danach werden sie gebannt. Erst wenn sie gebannt sind ist für eine Weile Ruhe.
 
+Menschen sind von einem Dämon besessen. Er kann gebannt werden, wenn das Banritual bekannt ist. Geht das schief und wird nicht der notwendige Wert im Wurf erreicht kommt es zu einem Kampf gegen die Dämon.
+
+Schwachpunkte können entweder durch recherche , zwischen den Abenteuern? oder durch einen besonderen Sieg gegen den Yokai bekannt werden. Ein besonderer Sieg ist ein Sieg mit doppelt so vielen Erfolgen wie notwendig wären den Yokai zu besiegen.
+
 ### Die Demension wechseln
 
-Um auf die Geisterebene zu kommen muss der entsprechende Charakter einfach nur eine Gefahrenprobe ablegen. Der Wurf ist immer erfolgreich es wird lediglich geprüft ob er einene Zustand davonträgt.
+Um auf die Geisterebene zu kommen muss der entsprechende Charakter einfach nur eine Gefahrenprobe ablegen. Der Wurf ist immer erfolgreich es wird lediglich geprüft ob er einen Zustand davonträgt.
 
 ### Abenteuer
 
