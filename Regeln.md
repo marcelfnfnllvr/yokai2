@@ -91,3 +91,12 @@ Um auf die Geisterebene zu kommen muss der entsprechende Charakter einfach nur e
 ### Abenteuer
 
 Um die Personen/Schlüssel zur Tür zu bekommen müssen die Yokai, die ihnen anhänglich sind, erst gebannt werden. Erst danach kann die Tür geschlossen werden. Die Yokai sind allerdings niemals die einzigen die Ärger machen. 
+
+### Der Glückswurf
+
+Falls es Mal zu einer Situation kommen sollte wo das Glück darüber entscheiden soll ob es einen Gegenstand am gewünschnten Ort gibt
+
+### Der Bonuswürfel
+
+- Bonuswürfel sind Bonuswürfel
+- Bonuswürfel für Items?
