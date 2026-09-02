@@ -17,9 +17,25 @@ Wenn der Erfolgsgrad erreicht wird, gilt die Probe als bestanden. Wird nur die H
 
 Bei einer Gefahrenprobe wird eine bestimmte Anzahl von W6 gegen den Korruptionswert des Charakters geworfen. Ist einer der Würfel im Ergebnis höher, steigt der Korruptionswert um eine Stufe. Falls mehrere der W6 höher sind steigt die Stufe entsprechend mehrfach. Die Spielleitung legt fest, wie viele W6 der Spieler werfen muss. In ungefährlichen Situationen ist keine Gefahrenprobe nötig. Sollte die Situation jedoch eine Gefahr darstellen, können es ein, zwei oder sogar drei Würfel sein. Sobald der Spieler eine seiner Fähigkeiten nutzt, muss die Gefahrenprobe immer mit einem Würfel extra bestanden werden. Anstatt das der Korroptionswert steigt kann immer auch ein Attribut oder ein Gegenstand temporär gestrichen werden.
 
+2.0
+
+Bei einer Gefahrenprobe wird eine bestimmte Anzahl von W6 auf einen Grundwert des Charakters geworfen. Die Höhe des erlittenen Schadens wird durch das Zählen von fünf und sechs im Wurf bestimmt. Danach wird das entsprechende Feld auf der Schadensleiste des Grundwertes markiert. Sollte dieses Feld schon markiert sein, wird das nächsthöhere Feld markiert.
+
+*Falls ein Charakter also schon einmal drei Schaden auf Körper bekommen hat und jetzt erneut drei Schaden bekommt, markiert er sich vier Schaden auf Körper. Sind vier Schaden auch markiert, dann markiert er sich fünf Schaden. Bekommt der selbe Charakter indes einen Schaden und dieses Feld ist noch nicht markiert, wird es ganz normal markiert. Geringere Felder markieren sich nicht automatisch. Es wird bei drei Schaden standardmäßig nur das Feld für drei Schaden markiert.*
+
 ### Hilfe anbieten
 
 In Yokai2 gibt es zwei Möglichkeiten, jemandem zu helfen: den passiven und den aktiven Weg. Beim passiven Weg hat ein Spielercharakter einen anderen Spielercharakter als Beziehung auf seiner Beziehungskarte. Sind beide Charaktere an einer Szene beteiligt, darf der Charakter, der die Probe ablegt, den Würfel des anderen Charakters in den Würfelpool aufnehmen, sofern es in der Situation sinnvoll ist, Hilfe anzubieten. Beim aktiven Weg beteiligen sich zwei oder mehr Charaktere an einer Situation und bilden jeweils ihren eigenen Würfelpool. Die gewürfelten Erfolge werden addiert und gemeinsam gegen den Erfolgsgrad der Situation gerechnet. Sollte die Situation eine Gefahrenprobe erfordern, muss diese von jedem teilnehmenden Charakter einzeln abgelegt werden. Überzählige Würfel, die zum Senken verwendet werden, zählen immer nur individuell und nicht für die gesamte Gruppe.
+
+### Yokai
+
+Nicht jeder Yokai ist ein direkt ein böser Geist der unruhe Stiftet und gebannt werden muss. Es kommen auch immer Yokai durch die Tore die maskariet unter den Menschen leben ohne aufzufallen.
+
+### Vorteil und Nachteil
+
+Ein Vorteil gewährt einen freien weiteren Versuch ohne zusätzlichen Gefahrenwürfel und halbiert die Gefahrenstufe der Aufgabe. Der weitere Versuch kann Vor- oder Nach dem normalen zweiten Versuch genutzt werden. Die Gefahrenstufe wird aufgerundet. 
+
+Ein Nachteil 
 
 ### Überzählige Erfolge
 
@@ -95,6 +111,23 @@ Um die Personen/Schlüssel zur Tür zu bekommen müssen die Yokai, die ihnen anh
 ### Der Glückswurf
 
 Falls es Mal zu einer Situation kommen sollte wo das Glück darüber entscheiden soll ob es einen Gegenstand am gewünschnten Ort gibt
+
+### Bonuspunkte
+
+Überzählige Erfolge werden eins zu eins in Bonuspunkte konvertiert. 
+
+- 1 Bonuspunkt für einen temporären Gegenstand mit 1W6.
+- 1 Bonuspunkt um die Gefahrenstufe der Probe um eins zu senken.
+- 2 Bonuspunkte für einen temporären Gegenstand mit 2W6.
+- 2 Bonuspunkte für einen temporären Gegenstand mit 1W6 und zwei Aufladungen.
+- 3 Bonuspunkte für einen temporären Gegenstand mit 1W12.
+- 3 Bonuspunkte für einen temporären Gegenstand mit 1W6 und drei Aufladungen.
+- 3 Bonuspunkte um einen Zustand zu entfernen.
+- 4 Bonuspunkte für einen temporären Gegenstand mit 3W6.
+- 5 Bonuspunkte für einen temporären Gegenstand mit 2W12.
+- 5 Bonuspunkte um zwei Zustände zu entfernen.
+
+
 
 ### Der Bonuswürfel
 
